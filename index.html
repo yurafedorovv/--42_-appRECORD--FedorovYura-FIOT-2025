@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Звіти з лабораторних робіт</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>ЗВІТИ З ЛАБОРАТОРНИХ РОБІТ</h2>
+  <p>з дисципліни «Інтернет-технології та проєктування WEB-застосувань»</p>
+  <p>Виконавець: студент групи ІС-42 — Федоров Юрій Ігорович</p>
+</header>
+
+<div class="top-menu">
+  <button class="active" onclick="showContent('lab1')">Лабораторна робота №1</button>
+  <button onclick="showContent('lab2')">Лабораторна робота №2</button>
+  <button onclick="showContent('lab3')">Лабораторна робота №3</button>
+  <button onclick="showContent('lab4')">Лабораторна робота №4</button>
+  <button onclick="showContent('lab5')">Лабораторна робота №5</button>
+  <button onclick="showContent('lab6')">Лабораторна робота №6</button>
+  <button onclick="showContent('lab7')">Лабораторна робота №7</button>
+  <button onclick="showContent('lab8')">Лабораторна робота №8</button>
+  <button onclick="showContent('lab9')">Лабораторна робота №9</button>
+</div>
+
+<div class="container">
+  <div class="sidebar">
+    <button onclick="showContent('tema')">Тема. Мета. Місце розташування сайту, звіту</button>
+    <button onclick="showContent('opis')">Опис предметного середовища. Опис бізнес-логіки</button>
+    <button onclick="showContent('struktura')">Структура документа</button>
+    <button onclick="showContent('table')">HTML-код ТАБЛИЦІ</button>
+    <button onclick="showContent('image')">HTML-код ЗОБРАЖЕННЯ</button>
+    <button onclick="showContent('form')">HTML-код ФОРМИ</button>
+    <button onclick="showContent('mainpage')">Головна сторінка WEB-застосунку</button>
+    <button onclick="showContent('maincode')"><b>Код головної сторінки WEB-застосунку</b></button>
+    <button onclick="showContent('result')">ВИСНОВКИ</button>
+  </div>
+
+  <div class="content" id="output">
+    <p><b>Місце виведення інформації</b></p>
+  </div>
+</div>
+
+<div class="photo">
+  <p>ФОТО студента</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
